@@ -1,5 +1,7 @@
 # Herdr Agent Usage
 
+> **Using the new Herdr (Herdr App + herdr-core)?** This plugin is for the terminal Herdr 0.9.x. In Herdr App, [herdr-mod-status-indicator](https://github.com/jermen/herdr-mod-status-indicator) collects usage on each agent host itself and shows it under every agent in the Agents list; it can also read this plugin's account-quota feed.
+
 Session usage, quota, context and spending data for other Herdr plugins.
 An original Python standard-library plugin with no UI, model calls or dependency
 on another Herdr plugin. Requires Python 3.11+ and Herdr 0.9.1 on Linux or macOS.
